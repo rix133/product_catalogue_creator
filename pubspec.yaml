@@ -1,5 +1,5 @@
 name: product_catalogue_creator
-description: Product catalogue creator.
+description: A local-first book catalogue and WooCommerce listing helper.
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -19,7 +19,7 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 version: 1.0.1+2
 
 environment:
-  sdk: '>=3.0.5 <4.0.0'
+  sdk: '>=3.10.0 <4.0.0'
 
 # Dependencies specify other packages that your package needs in order to work.
 # To automatically upgrade your package dependencies to the latest versions
@@ -28,25 +28,40 @@ environment:
 # the latest version available on pub.dev. To see which dependencies have newer
 # versions available, run `flutter pub outdated`.
 dependencies:
-  path_provider:
-  simple_barcode_scanner:
-  share_plus:
-  intl:
-  csv:
-  url_launcher:
+  archive: ^4.2.0
+  crypto: ^3.0.7
+  csv: ^8.0.0
+  drift: ^2.34.3
+  drift_flutter: ^0.3.1
+  file_selector: ^1.1.0
   flutter:
     sdk: flutter
+  material_ui: ^1.1.0
+  http: ^1.6.0
+  image: ^4.9.2
+  image_picker: ^1.2.3
+  mobile_scanner: ^7.5.0
+  path_provider: ^2.1.5
+  share_plus: ^13.0.0
+  url_launcher: ^6.3.2
+  uuid: ^4.6.0
 
-
-  # The following adds the Cupertino Icons font to your application.
-  # Use with the CupertinoIcons class for iOS style icons.
-  cupertino_icons: ^1.0.2
-flutter_icons:
-  image_path: 'assets/icon.png'
+  cupertino_icons: ^1.0.8
+flutter_launcher_icons:
+  image_path: 'assets/icon_v2.png'
   android: true
+  adaptive_icon_background: '#1B4D3E'
+  adaptive_icon_foreground: 'assets/icon_v2.png'
+  web:
+    generate: true
+    image_path: 'assets/icon_v2.png'
+    background_color: '#1B4D3E'
+    theme_color: '#1B4D3E'
 
 dev_dependencies:
-  flutter_launcher_icons:
+  build_runner: ^2.15.1
+  drift_dev: ^2.34.5
+  flutter_launcher_icons: ^0.14.4
   flutter_test:
     sdk: flutter
 
@@ -55,7 +70,7 @@ dev_dependencies:
   # activated in the `analysis_options.yaml` file located at the root of your
   # package. See that file for information about deactivating specific lint
   # rules and activating additional ones.
-  flutter_lints: ^2.0.0
+  flutter_lints: ^6.0.0
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
@@ -67,6 +82,10 @@ flutter:
   # included with your application, so that you can use the icons in
   # the material Icons class.
   uses-material-design: true
+
+  assets:
+    - development_info/high_value_isbn_watchlist.csv
+    - assets/data/collectible_heuristics.csv
 
   # To add assets to your application, add an assets section, like this:
   # assets:

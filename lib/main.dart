@@ -1,29 +1,24 @@
-import 'package:flutter/material.dart';
-
+import 'package:material_ui/material_ui.dart';
 import 'screens/home_screen.dart';
-
-import 'package:flutter/services.dart';
+import 'theme/app_theme.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
-  SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp])
-      .then((_) => runApp(const MyApp()));
+  runApp(const MyApp());
 }
 
-
 class MyApp extends StatelessWidget {
-  const MyApp({super.key});
+  const MyApp({super.key, this.home});
 
+  final Widget? home;
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Book Scanner',
+      title: 'Book Catalogue 2',
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(
-        primarySwatch: Colors.blue,
-      ),
-      home: const HomeScreen(),
+      theme: AppTheme.light(),
+      home: home ?? const HomeScreen(),
     );
   }
 }

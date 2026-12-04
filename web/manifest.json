@@ -1,12 +1,11 @@
 {
-    "name": "product_catalogue_creator",
-    "short_name": "product_catalogue_creator",
+    "name": "Book Catalogue 2",
+    "short_name": "Books 2",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
-    "orientation": "portrait-primary",
+    "background_color": "#1B4D3E",
+    "theme_color": "#1B4D3E",
+    "description": "A local-first book catalogue and WooCommerce listing helper.",
     "prefer_related_applications": false,
     "icons": [
         {

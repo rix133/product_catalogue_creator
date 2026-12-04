@@ -1,0 +1,7 @@
+id,enabled,risk_level,fields,all_terms,any_terms,reason
+taschen_sumo,true,HIGH,title|publisher|description,taschen|sumo,,TASCHEN SUMO edition may be collectible; inspect the physical copy.
+collector_edition,true,REVIEW,title|description,,collector's edition|collectors edition|collector edition,Collector edition wording found; inspect edition details.
+art_edition,true,REVIEW,title|description,,art edition,Art Edition wording found; inspect limitation and signature pages.
+limited_edition,true,REVIEW,title|description,,limited edition|numbered|signed,Limited numbered or signed wording found; inspect the physical copy.
+first_published,true,CHECK,title|description,,first published,First-published wording is a weak signal; check printing and condition.
+sealed_art_book,true,CHECK,title|publisher|description,sealed,,Sealed or shrink-wrapped stock may deserve a condition review.
